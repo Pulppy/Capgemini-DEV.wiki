@@ -11,6 +11,5 @@
 + Your branch will be "Delete" after 48h from the status issue "Close" .
 
 + For Manual Instruction Git please read the link below or contact with Mr.BinhDang
-https://backlogtool.com/git-tutorial/vn/stepup/stepup1_4.html
-
+https://backlogtool.com/git-tutorial/vn/stepup/stepup1_1.html
 + (Updating)
