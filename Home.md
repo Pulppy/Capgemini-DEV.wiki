@@ -2,7 +2,7 @@
 
 + Please commit your source before end day!
 
-+ Please create your branch allow this syntax: 
++ If get any task. Please create your branch allow this syntax: 
 
 + {Your Name} {Your Task} {Create Date} ({Your Issue} If you have issues).
 
